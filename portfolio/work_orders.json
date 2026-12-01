@@ -1,0 +1,32 @@
+[
+  {
+    "work_order": "W-01",
+    "attempt": 1,
+    "timestamp_ms": 1234,
+    "pickup": [
+      "kitchen",
+      "coke_dispenser"
+    ],
+    "dropoff": [
+      "bedroom_1",
+      "coke_ingestor_bedroom_1"
+    ],
+    "sku": "box",
+    "quantity": 1
+  },
+  {
+    "work_order": "W-02",
+    "attempt": 1,
+    "timestamp_ms": 1234,
+    "pickup": [
+      "kitchen",
+      "coke_dispenser"
+    ],
+    "dropoff": [
+      "bedroom_1",
+      "coke_ingestor_bedroom_1"
+    ],
+    "sku": "box",
+    "quantity": 1
+  }
+]

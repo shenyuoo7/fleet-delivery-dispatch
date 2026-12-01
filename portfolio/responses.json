@@ -1,0 +1,24 @@
+[
+  {
+    "request_id": "delivery_W-01_1",
+    "json_msg": {
+      "success": true,
+      "state": {
+        "booking": {
+          "id": "delivery.dispatch-1"
+        }
+      }
+    }
+  },
+  {
+    "request_id": "delivery_W-01_1",
+    "json_msg": {
+      "success": true,
+      "state": {
+        "booking": {
+          "id": "delivery.dispatch-1"
+        }
+      }
+    }
+  }
+]
