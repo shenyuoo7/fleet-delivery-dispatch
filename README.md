@@ -2,25 +2,22 @@
 
 为园区物料配送工单生成 Open-RMF 调度请求，关联取送站点、货品、请求号与平台任务号。接单、拒单和未回执工单保留在同一结果中，便于调度人员复查派发进度。
 
-**[查看核心源码 · `delivery.py`](delivery.py)**
+## 系统源码
 
-[test_portfolio.py](test_portfolio.py) · [responses.json](responses.json) · [work_orders.json](work_orders.json)
+系统采用 [rmf_demos](https://github.com/open-rmf/rmf_demos/tree/879e614db6c1041ca12f502e81f03f73d744eeda) 的源码快照，点击下列目录或文件即可查看实现。
 
-## 快速运行
+- [车队适配](rmf_demos_fleet_adapter)
+- [任务调度](rmf_demos_tasks)
+- [仿真启动](rmf_demos_gz)
+- [场景地图](rmf_demos_maps)
 
-在本仓库根目录运行。环境要求：Python 3.11 或更高版本。
+[原工程构建与运行说明](README.upstream.md)
 
-```sh
-python delivery.py work_orders.json --responses responses.json
-python -B -m unittest discover -s . -v
-```
+## 本仓库扩展
 
-## 验证范围
+**[查看核心源码 · `delivery.py`](project-extensions/fleet-delivery-dispatch/delivery.py)**
 
-离线回放两张工单，第一张收到两次相同的接单回执，结果中只关联一个调度任务。第二张始终没有收到回执，仍留在待跟进的工单清单中。
+[扩展说明、输入样例及运行步骤](project-extensions/fleet-delivery-dispatch/README.md)。运行其中命令前，将当前目录切换到 `project-extensions/fleet-delivery-dispatch`。
 
-[输入格式、接口说明与更多用法](IMPLEMENTATION.md)
+原工程的 GitHub Actions 配置保存在 `.github/upstream-workflows/`，可在本地查阅。
 
-## 接口与来源
-
-接口或数据格式参考 rmf_demos。[来源与对应版本](UPSTREAM.md)
