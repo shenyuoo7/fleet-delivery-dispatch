@@ -18,8 +18,4 @@ python -B -m unittest discover -s . -v
 
 - [查看核心源码 · delivery.py](project-extensions/fleet-delivery-dispatch/delivery.py)
 - [车队适配](rmf_demos_fleet_adapter) · [任务调度](rmf_demos_tasks) · [仿真启动](rmf_demos_gz) · [场景地图](rmf_demos_maps)
-- [接口、输入格式与示例](project-extensions/fleet-delivery-dispatch/IMPLEMENTATION.md)
-
-## 开源组件与许可
-
-Open-RMF Demos 提供配送场景、任务接口和车队适配。 [Open-RMF Demos 固定版本](https://github.com/open-rmf/rmf_demos/tree/879e614db6c1041ca12f502e81f03f73d744eeda) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](project-extensions/fleet-delivery-dispatch/IMPLEMENTATION.md) · [Open-RMF Demos 工程文档](README.upstream.md)
